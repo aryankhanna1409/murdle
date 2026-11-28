@@ -72,6 +72,6 @@ You can change `DIFFICULTY` (default `medium`) in `config.py` to adjust how gene
 
 Uses the ChatGPT API as-is, with no custom-trained model · just prompt design
 
-<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five pours, from robots to AI systems.</sub>
+<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five stops, from robots to AI systems.</sub>
 
 </div>
